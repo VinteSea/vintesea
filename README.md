@@ -2,8 +2,7 @@
 <img src="https://i.pinimg.com/originals/a5/81/eb/a581ebd0b8ff3d04fae875a1c79592f0.gif" height="400">
 <div align="center">
 ִֶָ 𓂃 ࣪˖ ִֶָ🐇་༘࿐<br>
- 
-𝓵𝓲𝓼𝓽𝓮𝓷 𝓽𝓸 𝓽𝓱𝓮​<br>
+<span style="color:#4996b3;">𝓵𝓲𝓼𝓽𝓮𝓷 𝓽𝓸 𝓽𝓱𝓮</span>
  
 𝔀𝓸𝓷𝓭𝓻𝓸𝓾𝓼 𝓼𝓸𝓾𝓷𝓭𝓼 𝓸𝓯 𝓽𝓱𝓮 𝓸𝓬𝓮𝓪𝓷<br>
 イチゴのケーキ<br>
@@ -16,7 +15,7 @@
 
 </div>  
 <p align="center">
-<img src="https://github.com/user-attachments/assets/d454ec33-3b0f-480b-88a3-d3fd9886b8b0" height="20">
+
 <div align="center">
   
 <a href="https://zyo.lol/cynei">zyo</a> ;
