@@ -2,7 +2,7 @@
 <img src="https://i.pinimg.com/originals/a5/81/eb/a581ebd0b8ff3d04fae875a1c79592f0.gif" height="400">
 <div align="center">
 ִֶָ 𓂃 ࣪˖ ִֶָ🐇་༘࿐<br>
- \color{#536F7B}{\textsf{ 𝓵𝓲𝓼𝓽𝓮𝓷 𝓽𝓸 𝓽𝓱𝓮​<br>}}
+ \color{#536F7B}{\textsf{𝓵𝓲𝓼𝓽𝓮𝓷 𝓽𝓸 𝓽𝓱𝓮​<br>}
 𝔀𝓸𝓷𝓭𝓻𝓸𝓾𝓼 𝓼𝓸𝓾𝓷𝓭𝓼 𝓸𝓯 𝓽𝓱𝓮 𝓸𝓬𝓮𝓪𝓷<br>
 イチゴのケーキ<br>
 
