@@ -19,7 +19,7 @@
 <img src="https://github.com/user-attachments/assets/d454ec33-3b0f-480b-88a3-d3fd9886b8b0" height="20">
 <div align="center">
   
-<a href="https://guns.lol/vintersea">gun</a> ;
+<a href="https://zyo.lol/cynei)">zyo</a> ;
 <a href="https://kamiebun.atabook.org/)">ata</a>
 
 </div>
