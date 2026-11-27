@@ -19,7 +19,7 @@
 <div align="center">
   
 <a href="https://zyo.lol/cynei">zyo</a> ;
-<a href="https://kamiebun.atabook.org/)">ata</a>
+<a href="https://vintesea.atabook.org/">ata</a>
 
 </div>
   
