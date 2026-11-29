@@ -28,6 +28,7 @@
 <a href="https://zyo.lol/cynei">zyo</a> ;
 <a href="https://vintesea.atabook.org/">ata</a>
 
+<img width="500" height="344" alt="shark fin pixel - Google 검색" src="https://github.com/user-attachments/assets/077c7511-9254-47a7-ae7a-7e765f5cc38f" />
 
 
 <a href="https://hits.sh/github.com/VinteSea/"><img alt="Hits" src="https://hits.sh/github.com/VinteSea.svg?style=flat-square&label=otpbias&extraCount=7777&color=30a1c6&labelColor=efead9&logo=%F0%9D%91%A1%F0%9D%91%92%F0%9D%91%92%F0%9D%91%A1%F0%9D%91%92%F0%9D%91%92%F0%9D%91%92%F0%9D%91%9D%F0%9D%91%9C%F0%9D%91%9F"/></a><br>
@@ -37,7 +38,6 @@
 <img width="250" height="170" alt="﹒⌗﹒Ivan   Till ⸝⸝" src="https://github.com/user-attachments/assets/c926056c-58e3-4ce9-92b9-15ad70ca2bb8" />
 <img width="250" height="170" alt="mizisua" src="https://github.com/user-attachments/assets/1ff96efc-04d8-4cd5-9df9-851b976f3937" />
 
-<img width="500" height="344" alt="shark fin pixel - Google 검색" src="https://github.com/user-attachments/assets/077c7511-9254-47a7-ae7a-7e765f5cc38f" />
 
 
 
