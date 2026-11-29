@@ -1,12 +1,12 @@
 <p align="center">
  <img width="600" height="300" alt="┊͙꒰ 𝚊𝚎𝚜𝚝𝚑𝚎𝚝𝚒𝚌 𝚊𝚗𝚒𝚖𝚎 𝚐𝚒𝚏𝚜 ꒱┊͙ - 🌳" src="https://github.com/user-attachments/assets/6296f128-263b-4bea-84fa-3da8580728d6"/>
 <div align="center">
-ִֶָ 𓂃 ࣪˖ ִֶָ🐇𓂃𓂃་༘࿐<br>
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&size=28&duration=3000&pause=1000&color=4894a5&center=true&vCenter=true&width=650&height=90&multiline=true&repeat=true&lines=listen+to+the%3Bwondrous+sounds+of+the+ocean" />
+ִֶָ 𓂃 ࣪˖ ִ🐇𓂃𓂃་༘<br>
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&size=24&duration=3000&pause=1000&color=4a93b9&center=true&vCenter=true&width=650&height=90&multiline=true&repeat=true&lines=listen+to+the%3Bwondrous+sounds+of+the+ocean" />
 </p>
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Sans+JP&size=28&color=40A5D9&center=true&width=400&lines=%E3%82%A4%E3%83%81%2B%E3%82%B4%E3%81%AE%2B%E3%83%BC%E3%82%AD" />
 </p>
-イチゴのケーキ<br>
 
 <div align="center">
 
