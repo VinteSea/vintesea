@@ -23,7 +23,7 @@
   
 <div align="center">
  
-<img width="540" height="304" alt="Post by @ladymahou · 10 images" src="https://github.com/user-attachments/assets/8817643d-e3ed-4b50-bc71-fc6cb92f55f3"/> 
+<img width="600" height="300" alt="Post by @ladymahou · 10 images" src="https://github.com/user-attachments/assets/8817643d-e3ed-4b50-bc71-fc6cb92f55f3"/> 
 
 <a href="https://zyo.lol/cynei">zyo</a> ;
 <a href="https://vintesea.atabook.org/">ata</a>
