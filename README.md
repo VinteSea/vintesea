@@ -10,7 +10,7 @@
 
 <div align="center">
 
-
+<a href="https://hits.sh/github.com/VinteSea/"><img alt="Hits" src="https://hits.sh/github.com/VinteSea.svg?label=ocean&extraCount=777&color=11a1cc&labelColor=f1e2d2"/></a>
 </div>
 
 </div>  
