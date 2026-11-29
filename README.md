@@ -30,7 +30,7 @@
 
 
 
-𝑜𝑡𝑝/𝑏𝑖𝑎𝑠<br>
+<a href="https://hits.sh/github.com/VinteSea/"><img alt="Hits" src="https://hits.sh/github.com/VinteSea.svg?style=flat-square&label=otpbias&extraCount=7777&color=30a1c6&labelColor=efead9&logo=%F0%9D%91%A1%F0%9D%91%92%F0%9D%91%92%F0%9D%91%A1%F0%9D%91%92%F0%9D%91%92%F0%9D%91%92%F0%9D%91%9D%F0%9D%91%9C%F0%9D%91%9F"/></a><br>
 <img width="250" height="170" alt="★" src="https://github.com/user-attachments/assets/dd48e193-8f89-4da8-8cbd-1f13c11d56b4" />
 <img width="250" height="170" alt="kenpaul#gmmtv" src="https://github.com/user-attachments/assets/107af9a0-4347-47d4-849a-8887617d35b3" />
 
