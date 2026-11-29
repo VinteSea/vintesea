@@ -16,15 +16,17 @@
 <p align="center">
 
 <div align="center">
-  
-<a href="https://zyo.lol/cynei">zyo</a> ;
-<a href="https://vintesea.atabook.org/">ata</a>
+
 
 </div>
   
 <div align="center">
  
 <img width="540" height="304" alt="Post by @ladymahou · 10 images" src="https://github.com/user-attachments/assets/8817643d-e3ed-4b50-bc71-fc6cb92f55f3"/> <br>
+
+<a href="https://zyo.lol/cynei">zyo</a> ;
+<a href="https://vintesea.atabook.org/">ata</a>
+
 
 
 𝑜𝑡𝑝/𝑏𝑖𝑎𝑠<br>
