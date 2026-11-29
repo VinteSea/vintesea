@@ -2,9 +2,10 @@
  <img width="600" height="300" alt="┊͙꒰ 𝚊𝚎𝚜𝚝𝚑𝚎𝚝𝚒𝚌 𝚊𝚗𝚒𝚖𝚎 𝚐𝚒𝚏𝚜 ꒱┊͙ - 🌳" src="https://github.com/user-attachments/assets/6296f128-263b-4bea-84fa-3da8580728d6"/>
 <div align="center">
 ִֶָ 𓂃 ࣪˖ ִֶָ🐇𓂃𓂃་༘࿐<br>
-<span style="color:#4996b3;">𝓵𝓲𝓼𝓽𝓮𝓷 𝓽𝓸 𝓽𝓱𝓮</span>
- 
-𝔀𝓸𝓷𝓭𝓻𝓸𝓾𝓼 𝓼𝓸𝓾𝓷𝓭𝓼 𝓸𝓯 𝓽𝓱𝓮 𝓸𝓬𝓮𝓪𝓷<br>
+  <img src="https://readme-typing-svg.demolab.com?font=Caveat&size=28&duration=3000&pause=1000&color=4894a5&center=true&vCenter=true&width=650&height=90&multiline=true&repeat=true&lines=listen+to+the%3Bwondrous+sounds+of+the+ocean" />
+</p>
+
+</p>
 イチゴのケーキ<br>
 
 <div align="center">
